@@ -1,7 +1,7 @@
 # FocusPulse
 
 <p>
-  <a href="https://github.com/aliimertcesur/focuspulse/actions/workflows/ci.yml"><img src="https://github.com/aliimertcesur/focuspulse/actions/workflows/ci.yml/badge.svg" alt="Swift CI" /></a>
+  <a href="https://github.com/aliimertcesur/focuspulse/actions/workflows/ci.yml"><img src="https://github.com/aliimertcesur/focuspulse/actions/workflows/ci.yml/badge.svg?branch=main" alt="Swift CI" /></a>
   <img src="https://img.shields.io/badge/Swift-6.0-F05138.svg?logo=swift&logoColor=white" alt="Swift 6" />
   <img src="https://img.shields.io/badge/Platform-iOS_17%2B-000000.svg?logo=apple&logoColor=white" alt="iOS 17+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981.svg" alt="License: MIT" /></a>

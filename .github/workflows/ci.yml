@@ -8,9 +8,12 @@ on:
 
 jobs:
   build_and_test:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
+    container:
+      image: swift:6.0
     steps:
       - uses: actions/checkout@v4
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: swift --version
       - run: swift build
       - run: swift test
